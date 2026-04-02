@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(circle at top left, #7ecbff 0%, transparent 30%),
+    radial-gradient(circle at bottom right, #5f8dff 0%, transparent 30%),
+    linear-gradient(135deg, #0b3c78, #0f5db8 55%, #2c8dff);
+  padding: 30px;
+}
+
+.logo {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  width: 170px;
+}
+
+.container {
+  width: 100%;
+  max-width: 720px;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(18px);
+  border-radius: 30px;
+  padding: 42px;
+  color: white;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.tag {
+  margin-bottom: 14px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  display: inline-block;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+.subtitle {
+  margin-bottom: 28px;
+}
+
+.amount-card {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 22px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+#amount {
+  font-size: 78px;
+  font-weight: bold;
+}
+
+.goal-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.progress-bar {
+  height: 24px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4fa3ff, #1e6eff);
+  transition: width 0.4s ease, background 0.4s ease;
+}
+
+/* Hauptbutton */
+.main-action {
+  margin-top: 10px;
+}
+
+.big-btn {
+  width: 100%;
+  padding: 26px;
+  font-size: 28px;
+  border-radius: 24px;
+}
+
+/* Basis Button */
+.btn {
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(135deg, #4fa3ff, #1e6eff);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* 🔥 Reset unten rechts */
+.reset-floating {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  font-size: 14px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  backdrop-filter: blur(10px);
+  transition: 0.2s;
+}
+
+.reset-floating:hover {
+  background: rgba(255,255,255,0.3);
+}
